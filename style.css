@@ -1,0 +1,19 @@
+body{
+margin:0;color:white;font-family:Arial;
+background:linear-gradient(-45deg,#1e3c72,#2a5298,#6a11cb,#2575fc);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+#splash{position:fixed;inset:0;display:flex;justify-content:center;align-items:center;font-size:3em;background:black;animation:hide 3s forwards;}
+@keyframes hide{80%{opacity:1}100%{opacity:0;visibility:hidden}}
+header{display:flex;justify-content:space-between;padding:15px;background:rgba(0,0,0,.4)}
+.btn{padding:10px;background:#222;color:white;text-decoration:none;border:none}
+#search{display:block;margin:20px auto;padding:10px;width:60%}
+#addBtn{font-size:60px;width:120px;height:120px;border-radius:50%}
+#adminPanel{text-align:center;margin:20px}
+#mods{display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+.card{background:rgba(0,0,0,.4);padding:10px;width:280px}
+.card img{width:100%}
+.modal{display:none;position:fixed;inset:0;background:#0008}
+.box{background:#222;padding:20px;width:300px;margin:100px auto}

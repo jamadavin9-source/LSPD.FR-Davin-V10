@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LSPD.FR Davin Mod Katalog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash">
+  <h1>LSPD.FR Davin</h1>
+</div>
+
+<header>
+  <div class="logo">LSPD.FR Davin Mod Katalog</div>
+  <div>
+    <a class="btn" href="https://discord.gg/ws8WUJsbge" target="_blank">Discord</a>
+    <button id="loginBtn" class="btn">Admin Login</button>
+  </div>
+</header>
+
+<main>
+  <input id="search" placeholder="Mods suchen...">
+  <div id="adminPanel" hidden>
+    <button id="addBtn">+</button>
+  </div>
+  <div id="mods"></div>
+</main>
+
+<div id="loginModal" class="modal">
+  <div class="box">
+    <h2>Admin Login</h2>
+    <input id="user" placeholder="Benutzername">
+    <input id="pass" type="password" placeholder="Passwort">
+    <button onclick="login()">Login</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
